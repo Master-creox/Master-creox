@@ -402,6 +402,7 @@ Projects you can open and try right now — not screenshots, running systems.
 | **Ethical Hacking Practice Lab** | Authorized-only practice lab with an authorization gate — own devices and lab VMs only | [Open lab](https://master-creox.github.io/ethical-hacking-practice-lab/) | [Repo](https://github.com/Master-creox/ethical-hacking-practice-lab) |
 | **Aegis Prime** | AI HUD desktop app — limited web demo in the browser (full app runs on PC) | [Open demo](https://master-creox.github.io/aegis-prime/) | [Repo](https://github.com/Master-creox/aegis-prime) |
 | **B.A.A.P** | Private personal AI companion — live for my own use, code and link not public | Private | Private |
+| **BAOS** | Personal operating system project — private, in development | Private | Private |
 
 > Free-tier hosting note: Render services sleep after inactivity, so the first open can take ~30–50 seconds to wake up.
 
