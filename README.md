@@ -388,6 +388,23 @@ A practice lab with 20 tools and an authorization gate — for your own devices,
 
 `Practice Lab` · `Authorization Gate` · `Defensive Learning`
 
+
+### `◈` 𝗟𝗜𝗩𝗘 · 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦
+
+Projects you can open and try right now — not screenshots, running systems.
+
+| Project | What it does | Live | Code |
+|---|---|---|---|
+| **SentinelAI** | Autonomous AI SOC dashboard — detects and explains attacks on simulated traffic (labelled as simulated in the UI) | [Open dashboard](https://sentinel-ai-soc-4azr.onrender.com) | [Repo](https://github.com/Master-creox/sentinel-ai-soc) |
+| **Master CreoX API** | Self-reliant FastAPI gateway with its own engine, API keys, JWT auth and rate limiting | [Open API](https://master-creox-api.onrender.com/) | [Repo](https://github.com/Master-creox/master-creox-api) |
+| **CreoX Tech Labs** | Community site for my cybersecurity-awareness work — safety tips, games and projects | [Open site](https://master-creox.github.io/CreoX-labs/) | [Repo](https://github.com/Master-creox/CreoX-labs) |
+| **ScamShield Global** | Layered scam protection — URL risk checks and message analysis in the browser | [Open site](https://master-creox.github.io/scamshield-global/) | [Repo](https://github.com/Master-creox/scamshield-global) |
+| **Ethical Hacking Practice Lab** | Authorized-only practice lab with an authorization gate — own devices and lab VMs only | [Open lab](https://master-creox.github.io/ethical-hacking-practice-lab/) | [Repo](https://github.com/Master-creox/ethical-hacking-practice-lab) |
+| **Aegis Prime** | AI HUD desktop app — limited web demo in the browser (full app runs on PC) | [Open demo](https://master-creox.github.io/aegis-prime/) | [Repo](https://github.com/Master-creox/aegis-prime) |
+| **B.A.A.P** | Private personal AI companion — live for my own use, code and link not public | Private | Private |
+
+> Free-tier hosting note: Render services sleep after inactivity, so the first open can take ~30–50 seconds to wake up.
+
 <br>
 
 ---
