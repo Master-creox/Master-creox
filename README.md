@@ -448,7 +448,7 @@ My background combines defensive security, AI, software development, and content
 
 ### `▸` 𝗙𝗢𝗨𝗡𝗗𝗜𝗡𝗚 · 𝗧𝗘𝗔𝗠 · 𝗠𝗘𝗠𝗕𝗘𝗥 / 𝗧𝗘𝗖𝗛𝗡𝗢𝗟𝗢𝗚𝗬 · 𝗢𝗙𝗙𝗜𝗖𝗘𝗥 — 𝗖𝗛𝗘𝗔𝗞𝗦𝗧𝗔𝗥 · 𝗣𝗩𝗧. · 𝗟𝗧𝗗.
 
-Founding team member and Technology Officer at Cheakstar Pvt. Ltd., working across technology and product execution.
+Founding team member and Technology Officer at Cheakstar Pvt. Ltd. (Jan 2023 – Jan 2026), working across technology and product execution.
 
 ### `▸` 𝗔𝗜 · 𝗜𝗡𝗧𝗘𝗥𝗡 — 𝗖𝗢𝗗𝗘𝗔𝗟𝗣𝗛𝗔
 
